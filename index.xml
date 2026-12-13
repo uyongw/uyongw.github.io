@@ -20,10 +20,12 @@
       <link>https://uyongw.github.io/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://uyongw.github.io/about/</guid>
-      <description>&lt;p&gt;Notes on intelligence, learning, and autonomous driving.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;GitHub：&lt;a href=&#34;https://github.com/uyongw&#34;&gt;uyongw&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
+      <description>&lt;img src=&#34;https://uyongw.github.io/yong-portrait-study-v2_hu_77688e8a3fba298c.jpg&#34; alt=&#34;Yong 的黑白肖像&#34; width=&#34;180&#34; height=&#34;180&#34; style=&#34;float:right; width:min(36%,180px); height:auto; margin:0 0 1rem 1.25rem; border-radius:10px&#34;&gt;
+
+&lt;p&gt;&lt;strong&gt;探索智能，也探索我们自己。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Notes on intelligence, learning, and autonomous driving.&lt;/p&gt;
+&lt;p&gt;你好，我是 Yong。我在这里记录关于人工智能、学习与自动驾驶的思考。&lt;/p&gt;
+&lt;p&gt;我好奇，一辆车怎样从不断变化的路况中判断下一步该怎么走。我也好奇，当机器越来越擅长帮我们抵达目的地，我们会怎样决定自己想去哪里？&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

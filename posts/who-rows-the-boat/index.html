@@ -332,6 +332,27 @@
     </ul>
 
   </footer>
+<link rel="stylesheet" href="/waline/waline.9e418af7d3a507f6c4add97932ed728cd08a81693934f677c75143c726523976.css">
+<section class="reader-notes" id="comments">
+  <h2>读者留言</h2>
+  <p>昵称和邮箱均可选。留言经审核后公开，请勿在正文中填写私人联系方式。</p>
+  <div id="waline" data-server="https://yongs-notes-waline.uyong-w.workers.dev" data-path="/posts/who-rows-the-boat/">正在加载留言…</div>
+  <script type="module">
+    const el = document.querySelector('#waline');
+    try {
+      const {init} = await import("/waline/waline.4a1ea2b6921dbf818913901391bc1f50b92d451b81265b069f123c98a6db1296.js");
+      init({
+        el, serverURL: el.dataset.server, path: el.dataset.path,
+        lang: 'zh-CN', dark: 'html[data-theme="dark"]',
+        login: 'disable', meta: ['nick', 'mail'], requiredMeta: [],
+        imageUploader: false, search: false, pageview: false,
+        emoji: false, wordLimit: 2000, locale: {placeholder: '分享你的想法…'}
+      });
+    } catch {
+      el.textContent = '留言暂时无法加载，请稍后刷新。';
+    }
+  </script>
+</section>
 
 </article>
     </main>
